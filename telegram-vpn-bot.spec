@@ -1,7 +1,7 @@
 %bcond_without check
 
 Name:           telegram-vpn-bot
-Version:        0.3.2
+Version:        0.3.3
 # Release: computed by rpm-build.sh (--define release N = commits since
 # the last tag + 1); defaults to 1 when release is not defined.
 Release:        %{?release}%{!?release:1}%{?dist}
@@ -115,6 +115,9 @@ done
 %{_sysusersdir}/%{name}.conf
 
 %changelog
+* Fri Dec 11 2026 Federico Simoncelli <federico.simoncelli@gmail.com> - 0.3.3-%{?release}%{!?release:1}
+- Updated to upstream 0.3.3
+
 * Sun Nov 22 2026 Federico Simoncelli <federico.simoncelli@gmail.com> - 0.3.2-%{?release}%{!?release:1}
 - Updated to upstream 0.3.2
 
