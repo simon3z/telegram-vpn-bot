@@ -1337,7 +1337,7 @@ dependencies = [
 
 [[package]]
 name = "telegram-vpn-bot"
-version = "0.3.3"
+version = "0.3.4"
 dependencies = [
  "async-trait",
  "defguard_wireguard_rs",
