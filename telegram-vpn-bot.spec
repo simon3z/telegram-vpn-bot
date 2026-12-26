@@ -101,8 +101,8 @@ done
 %preun
 %systemd_preun %{name}.service
 
-%postun
-%systemd_postun %{name}.service
+%posttrans
+%systemd_posttrans_with_restart %{name}.service
 
 %files
 %license LICENSE
